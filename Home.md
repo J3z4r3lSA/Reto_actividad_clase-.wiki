@@ -1,4 +1,5 @@
-** Animación en Processing**
+### **Animación en processing**
+
 by José Jezarel Sánchez Mijares 
 El objetivo de esta actividad es realizar una animación en "processing" que cumpliera las siguientes condiciones:
 * Pantalla de 680X680 
@@ -11,7 +12,7 @@ El objetivo de esta actividad es realizar una animación en "processing" que cum
 
 Para poder implementar este código establecí una clase a la cual llame carro, que se inicializaba con variables que describieran el color del objeto, y su tamaño y lugar, en esta clase establecí dos funciones principales,  display, y drive, la primera me iba a mostrar el objeto completo en el lienzo, y en la función de dirve se va establecer todas las condiciones pedidas y el movimiento de nuestro objeto, como los limites hasta donde se puede mover, y los cambios de color, para conseguir esto, programe que cada ves que nuestro objeto se acercara a la posición 680 x o y o 0 en x o y este ya no pudiese avanzar más, y para el fondo establecí variables que fuesen cambiando cada vez que la condición se cumpliera 
 
-**Resultados**
+**### Resultados**
 Finalmente en el código a continuación se observa todo lo planteado anteriormente y se observa en el video de youtube (liga adjunta) como los resultados son satisfactorios 
 ```c Car myCar1;
 void setup() {
@@ -120,8 +121,8 @@ class Car {
 } ``` 
 ![Imagen_reto](https://user-images.githubusercontent.com/100952258/156800002-2f624fc1-24b3-4494-9e27-daf8584de7de.png)
 
-**Video de resultados**
+### **Video de resultados**
 https://youtu.be/esrPsuo_4is
 
-**Conclusión**
+### **Conclusión**
 Esta actividad fue bastante entretenida y el código no resulto ser muy complejo, ya que solo hay que tener cuidado con las condiciones que establecemos para que así no tengamos ningún inconveniente en los resultados 
