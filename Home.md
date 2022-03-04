@@ -1,6 +1,7 @@
 ### **Animación en processing**
 
 by José Jezarel Sánchez Mijares 
+
 El objetivo de esta actividad es realizar una animación en "processing" que cumpliera las siguientes condiciones:
 * Pantalla de 680X680 
 *Uso de las teclas w (arriba), a(izquierda), d(derecha) y s(abajo) para su movimiento
