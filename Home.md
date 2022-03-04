@@ -118,7 +118,8 @@ class Car {
       //background(back1,back2,back3);
     }
     background(back1, back2, back3);
-  }} ``` 
+  }} 
+``` 
 ![Imagen_reto](https://user-images.githubusercontent.com/100952258/156800002-2f624fc1-24b3-4494-9e27-daf8584de7de.png)
 ![](https://user-images.githubusercontent.com/100952258/156800002-2f624fc1-24b3-4494-9e27-daf8584de7de.png)
 ### **Video de resultados**
